@@ -1,0 +1,16 @@
+<!-- git  -->
+.git
+.gitignore
+
+<!-- docker  -->
+.docker
+
+<!-- python app  -->
+app/__pycache__/
+app/*/__pycache__/
+app/*/*/__pycache__/
+app/*/*/*/__pycache__/
+venv/
+.venv/
+.env/
+
